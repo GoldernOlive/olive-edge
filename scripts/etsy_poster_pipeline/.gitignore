@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+poster_output/
+products.json

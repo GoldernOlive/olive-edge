@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Abstract Terracotta Line Art Poster",
+    "prompt": "Minimalist abstract line art print, terracotta and cream tones, single continuous curved line forming an organic abstract shape, modern boho wall art, clean negative space, high-end gallery print aesthetic, no text, no watermark, no frame",
+    "category": "Abstract Wall Art",
+    "materials": ["Premium matte poster paper", "Giclee print"],
+    "features": ["Print-on-demand", "Fade-resistant ink", "Ready to frame"],
+    "base_price": 12.99
+  },
+  {
+    "name": "Botanical Eucalyptus Sketch Poster",
+    "prompt": "Elegant botanical line drawing of eucalyptus branches, sage green on off-white background, delicate hand-drawn illustration style, minimalist nature wall art, no text, no watermark, no frame",
+    "category": "Botanical Wall Art",
+    "materials": ["Premium matte poster paper", "Giclee print"],
+    "features": ["Print-on-demand", "Fade-resistant ink", "Ready to frame"],
+    "base_price": 12.99
+  }
+]
