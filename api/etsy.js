@@ -6,10 +6,11 @@ export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
   if (req.method === 'OPTIONS') return res.status(200).end();
 
-  const ETSY_KEY    = process.env.ETSY_API_KEY       || 'vqtvuckq3kqmsnklxmxbhd36';
+  const ETSY_KEY    = process.env.ETSY_API_KEY;
   const ETSY_SECRET = process.env.ETSY_SHARED_SECRET || '';
   const { path } = req.query;
 
+  if (!ETSY_KEY) return res.status(500).json({ error: 'ETSY_API_KEY is not configured' });
   if (!path) return res.status(400).json({ error: 'Missing path parameter' });
 
   try {
